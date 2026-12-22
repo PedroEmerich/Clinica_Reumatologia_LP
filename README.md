@@ -23,6 +23,8 @@ assets/css/styles.css      Estilos, temas e responsividade
 assets/js/main.js          Interações (bloco CONFIG no topo)
 assets/js/spine.js         Coluna 3D (gerado a partir de src/spine.js)
 src/spine.js               Código-fonte da coluna 3D
+portal/                    Código-fonte do portal demonstrativo (React + Vite)
+sistema/                   Portal já compilado, publicado em <site>/sistema/
 assets/fonts/              Instrument Serif, Geist e Geist Mono (licença OFL)
 assets/img/                Favicon, ícone Apple e imagem de compartilhamento
 ```
@@ -54,6 +56,19 @@ npm run build   # gera assets/js/spine.js a partir de src/spine.js
 ```
 
 Para testar o 3D num navegador sem GPU, abra a página com `?3d=1`.
+
+## Portal demonstrativo
+
+O portal do paciente e da equipe (antes no repositório `Clinica_Reumatologia_Dev`) agora fica aqui. A landing page leva até ele pelos botões "Portal do paciente" (cabeçalho, menu, formulário e rodapé), que abrem `sistema/`. Detalhes de uso e contas de demonstração estão em `portal/README.md`.
+
+Para editar o portal:
+
+```bash
+cd portal
+npm install
+npm run dev     # testar em http://localhost:5173
+npm run build   # gera a pasta ../sistema, que é a publicada
+```
 
 ## Publicação
 

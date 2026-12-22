@@ -588,6 +588,7 @@ html.menu-open .header::before { opacity: 0; }
 .nav__link {
   position: relative;
   display: inline-block;
+  white-space: nowrap;
   overflow: hidden;
   padding-block: .2rem;
   font-size: .92rem;
@@ -681,6 +682,7 @@ html.menu-open .menu__link:nth-child(3) { transition-delay: .35s; }
 html.menu-open .menu__link:nth-child(4) { transition-delay: .4s; }
 html.menu-open .menu__link:nth-child(5) { transition-delay: .45s; }
 html.menu-open .menu__link:nth-child(6) { transition-delay: .5s; }
+html.menu-open .menu__link:nth-child(7) { transition-delay: .55s; }
 .menu__foot {
   display: grid;
   gap: 1.25rem;
@@ -2067,6 +2069,8 @@ html.no-js .wa-float { opacity: 1; transform: none; }
 
 @media (max-width: 1279px) {
   .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  /* Header com dois botões: sem o subtítulo da marca para caber */
+  .brand__tag { display: none; }
 }
 
 @media (max-width: 1023px) {
@@ -2157,7 +2161,8 @@ html.no-js .wa-float { opacity: 1; transform: none; }
 
 @media (max-width: 639px) {
   :root { --header-h: 4.25rem; }
-  .header__cta { display: none; }
+  .header__cta,
+  .header__portal { display: none; }
   .brand__name { font-size: 1.6rem; }
 
   /* No celular o hero prioriza a coluna, o título e o botão de agendamento */
